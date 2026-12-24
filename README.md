@@ -4,6 +4,8 @@ An AI-powered global travel planning assistant that uses multiple specialized AI
 ## 📸 Application Preview
 
 ![TripMind AI Home Page](screenshots/tripmind-home.png)
+### Generated Travel Plan
+![TripMind AI Travel Overview](screenshots/tripmind-overview.png)
 ## ✨ Overview
 
 TripMind AI simplifies travel planning by coordinating multiple AI agents through LangGraph. Users provide their journey details, and the system generates a structured travel plan based on their destination, dates, budget, travel preferences, and special requirements.
